@@ -147,8 +147,13 @@ def test_security_policy_present_and_sla():
     content = _read_text("SECURITY.md")
     assert "48 hours" in content or "48 Stunden" in content
     assert "5 business days" in content or "5 Werktagen" in content
-    assert "security@open-bricks.org" in content
-    assert "security@ellmos.ai" in content
+    fallback = "https://github.com/ellmos-ai/report-forge/issues/new?title=Security%20contact%20request"
+    english, german = content.split("## Deutsche Sicherheitsrichtlinie", maxsplit=1)
+    assert fallback in english
+    assert fallback in german
+    assert "SECURITY.md#reporting-a-vulnerability" in _read_text("README.md")
+    assert "SECURITY.md#sicherheitslücke-melden" in _read_text("README_de.md")
+    assert "SECURITY.md#reporting-a-vulnerability" in _read_text("README_es.md")
 
 
 def test_readme_bilingual_parity():

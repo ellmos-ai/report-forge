@@ -292,7 +292,7 @@ All 43 tests verify:
 `report-forge` enforces strict local-first processing, zero unexpected network egress, and fail-closed pseudonymization. For vulnerability disclosures and security policies, see [SECURITY.md](SECURITY.md).
 
 - **SLA**: Initial response within 48 hours; status update and triage within 5 business days.
-- **Contact**: `security@ellmos.ai` / `security@open-bricks.org`
+- **Vulnerability reporting**: Follow the private reporting and contact-request instructions in [SECURITY.md](SECURITY.md#reporting-a-vulnerability).
 
 ---
 
