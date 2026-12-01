@@ -18,7 +18,7 @@ Language: [English](README.md) | [Deutsch](README_de.md) | [Español](README_es.
 ![Umbrella](https://img.shields.io/badge/umbrella-open--bricks-indigo.svg)
 
 > [!NOTE]
-> Dieses Repository ist für KI-Agenten und automatisierte Workflows optimiert. Maschinenlesbare Spezifikationen, Laufzeit-Invarianten und Integrations-Blueprints befinden sich in [`llms.txt`](llms.txt), [`SKILL.md`](SKILL.md) sowie [`MARKETING-LOG.txt`](MARKETING-LOG.txt).
+> Dieses Repository ist für KI-Agenten und automatisierte Workflows optimiert. Maschinenlesbare Spezifikationen, Laufzeit-Invarianten und Integrations-Blueprints befinden sich in [`llms.txt`](llms.txt) und [`SKILL.md`](SKILL.md).
 
 Domänen-neutraler Kern für schema-gebundene, anonymisierbare Berichts-Pipelines: Quelldokumente extrahieren → LLM-Prompt gegen ein konfigurierbares JSON-Schema erzeugen → Word-Vorlage mit dem strukturierten LLM-Ergebnis befüllen. Datenschutzmodi schaltbar zwischen `mode="anonymized"` (DSGVO Art. 4(5) Fail-Closed Pseudonymisierung) und `mode="plain"`.
 

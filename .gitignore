@@ -17,6 +17,8 @@ LOCK*.txt
 # Generierte Berichte (nur synthetische Beispiele in examples/ sind Teil des Repos)
 output/
 /BEFUND.md
+/BEFUNDE.md
+/MARKETING-LOG.txt
 
 # Interne Arbeitsdokumente
 _intern/

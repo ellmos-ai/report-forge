@@ -18,7 +18,7 @@ Language: [English](README.md) | [Deutsch](README_de.md) | [Español](README_es.
 ![Umbrella](https://img.shields.io/badge/umbrella-open--bricks-indigo.svg)
 
 > [!NOTE]
-> This repository is optimized for AI agents and automated workflows. Machine-readable specifications, runtime invariants, and integration blueprints can be found in [`llms.txt`](llms.txt), [`SKILL.md`](SKILL.md), and [`MARKETING-LOG.txt`](MARKETING-LOG.txt).
+> This repository is optimized for AI agents and automated workflows. Machine-readable specifications, runtime invariants, and integration blueprints can be found in [`llms.txt`](llms.txt) and [`SKILL.md`](SKILL.md).
 
 Domain-neutral core engine for schema-bound, anonymizable report generation pipelines: extract source documents → build LLM prompt bound to a JSON schema → populate Word (`.docx`) template with structured LLM responses. Privacy modes switchable between `mode="anonymized"` (GDPR Art. 4(5) fail-closed pseudonymization) and `mode="plain"`.
 

@@ -20,7 +20,7 @@ Idioma: [English](README.md) | [Deutsch](README_de.md) | [Español](README_es.md
 ![Ecosistema](https://img.shields.io/badge/umbrella-open--bricks-indigo.svg)
 
 > [!NOTE]
-> Este repositorio está optimizado para agentes de IA y flujos de trabajo automatizados. Las especificaciones legibles por máquinas, las invariantes en tiempo de ejecución y los planos de integración se encuentran en [`llms.txt`](llms.txt), [`SKILL.md`](SKILL.md) y [`MARKETING-LOG.txt`](MARKETING-LOG.txt).
+> Este repositorio está optimizado para agentes de IA y flujos de trabajo automatizados. Las especificaciones legibles por máquinas, las invariantes en tiempo de ejecución y los planos de integración se encuentran en [`llms.txt`](llms.txt) y [`SKILL.md`](SKILL.md).
 
 Motor central independiente del dominio para canalizaciones de generación de informes vinculadas a esquemas y con posibilidad de anonimización: extrae documentos de origen → crea un prompt para un LLM sujeto a un esquema JSON → rellena una plantilla de Word (`.docx`) con respuestas estructuradas del LLM. Los modos de privacidad se pueden alternar entre `mode="anonymized"` (seudonimización con denegación segura ante fallos, según el art. 4, apdo. 5, del RGPD) y `mode="plain"`.
 
