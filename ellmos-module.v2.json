@@ -2,6 +2,8 @@
   "schema": "ellmos.module.v2",
   "id": "report-forge",
   "display_name": "report-forge",
+  "description": "Domain-neutral engine for report pipelines: extract source documents, build a prompt bound to a JSON schema and fill a Word template with the structured model answer; anonymised or plain mode.",
+  "description_i18n": {"de": "Neutrale Engine für Berichts-Abläufe: Quelldokumente auslesen, einen Prompt passend zu einem JSON-Schema bauen und eine Word-Vorlage mit der strukturierten KI-Antwort füllen; wahlweise mit Anonymisierung.", "en": "Domain-neutral engine for report pipelines: extract source documents, build a prompt bound to a JSON schema and fill a Word template with the structured model answer; anonymised or plain mode."},
   "category": "domains",
   "kind": "workflow",
   "status": "released",
