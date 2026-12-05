@@ -94,7 +94,7 @@ def test_pyproject_pep621_metadata():
     assert urls.get("Issues") == "https://github.com/ellmos-ai/report-forge/issues"
     assert urls.get("Changelog") == "https://github.com/ellmos-ai/report-forge/blob/main/CHANGELOG.md"
     assert urls.get("Security") == "https://github.com/ellmos-ai/report-forge/blob/main/SECURITY.md"
-    assert urls.get("Marketing Log") == "https://github.com/ellmos-ai/report-forge/blob/main/MARKETING-LOG.txt"
+    assert "Marketing Log" not in urls
     assert urls.get("Parent Organization") == "https://github.com/ellmos-ai"
     assert urls.get("Umbrella Ecosystem") == "https://github.com/open-bricks"
 
@@ -184,30 +184,11 @@ def test_schema_and_template_contracts():
     assert errors == []
 
 
-def test_marketing_log_presence_and_structure():
-    """Verify MARKETING-LOG.txt is present with personas, keywords, directories, and blueprints."""
-    content = _read_text("MARKETING-LOG.txt")
-    assert "MARKETING-LOG" in content
-    assert "ellmos-ai/report-forge" in content
-    assert "1.1.6" in content
-
-    # Personas
-    assert "Persona 1:" in content
-    assert "Enterprise Data Protection Officers" in content
-    assert "Persona 2:" in content
-    assert "Persona 3:" in content
-    assert "Persona 4:" in content
-
-    # Keywords & Directories
-    assert "Discoverability Keywords" in content
-    assert "Awesome-Python" in content
-    assert "Awesome-Privacy" in content
-    assert "PyPI" in content
-
-    # Blueprints
-    assert "Blueprint A:" in content
-    assert "Blueprint B:" in content
-    assert "Blueprint C:" in content
+def test_internal_marketing_log_is_not_advertised():
+    """The marketing log is a local working document."""
+    assert "/MARKETING-LOG.txt" in _read_text(".gitignore").splitlines()
+    for name in ("README.md", "README_de.md", "README_es.md", "llms.txt"):
+        assert "MARKETING-LOG.txt" not in _read_text(name)
 
 
 def test_sequence_diagram_and_mermaid_hygiene():
