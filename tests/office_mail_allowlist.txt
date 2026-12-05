@@ -1,0 +1,6 @@
+# Erlaubte getrackte Office- und Mail-Dateien, eine pro Zeile.
+# Format: <Pfad relativ zum Repo> | <Begründung>
+# Jeder Eintrag braucht zusätzlich ein !-Muster in .gitignore.
+# Echte Berichte, fremde Vorlagen und Mails gehören nie ins Repo, auch nicht als Fixture.
+templates/example_template.docx | Neutrale Beispielvorlage, gebaut von _tools/build_example_template.py; nur Platzhalter, keine Bilder; config.json verweist darauf.
+report_forge/data/example_template.docx | Mitgelieferte Standardvorlage des Pakets (DEFAULT_TEMPLATE_PATH), inhaltsgleich mit templates/example_template.docx.
