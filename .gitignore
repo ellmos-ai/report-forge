@@ -48,3 +48,18 @@ Thumbs.db
 *.bak
 *.swp
 *~
+
+# Office- und Mail-Dateien nie committen (Berichte, Vorlagen, Mails).
+# Ausnahmen stehen mit Begründung in tests/office_mail_allowlist.txt und hier als !-Muster.
+# Prüfung: tests/test_tracked_office_files.py
+*.docx
+*.doc
+*.xlsx
+*.xls
+*.odt
+*.ods
+*.pdf
+*.msg
+*.eml
+!/templates/example_template.docx
+!/report_forge/data/example_template.docx
