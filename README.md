@@ -4,7 +4,7 @@
 
 Language: [English](README.md) | [Deutsch](README_de.md) | [Español](README_es.md)
 
-![CI](https://github.com/ellmos-ai/report-forge/actions/workflows/tests.yml/badge.svg)
+![CI](https://github.com/open201miles/report-forge/actions/workflows/tests.yml/badge.svg)
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)
 ![Pytest](https://img.shields.io/badge/pytest-43%20passed-brightgreen.svg)
@@ -261,11 +261,11 @@ The `report-forge` architecture guarantees the following 8 runtime invariants:
 
 | Repository | Role & Focus | Integration Point |
 |---|---|---|
-| [`anonymizer`](https://github.com/ellmos-ai/anonymizer) | PII Masking & Cryptographic Engine | Privacy protection layer for `mode="anonymized"` |
+| [`anonymizer`](https://github.com/open201miles/anonymizer) | PII Masking & Cryptographic Engine | Privacy protection layer for `mode="anonymized"` |
 | [`foerderplaner`](https://github.com/ellmos-ai/foerderplaner) | Educational & Assessment Domain Overlay | Domain overlay implementing ICF schemas and school report templates |
-| [`worksheet-generator`](https://github.com/ellmos-ai/worksheet-generator) | Educational Task Sheet Compiler | Generates complementary exercise sheets and instructional handouts |
-| [`coma`](https://github.com/ellmos-ai/coma) | Headless Multi-Agent Harness | Orchestrates autonomous background report processing pipelines |
-| [`usmc`](https://github.com/ellmos-ai/usmc) | Universal State Machine Controller | Governs batch pipeline transitions and lifecycle safety |
+| [`worksheet-generator`](https://github.com/open201miles/worksheet-generator) | Educational Task Sheet Compiler | Generates complementary exercise sheets and instructional handouts |
+| [`coma`](https://github.com/open201miles/coma) | Headless Multi-Agent Harness | Orchestrates autonomous background report processing pipelines |
+| [`usmc`](https://github.com/open201miles/usmc) | Universal State Machine Controller | Governs batch pipeline transitions and lifecycle safety |
 | [`open-bricks`](https://github.com/open-bricks) | Umbrella Developer Tool Ecosystem | Cross-project governance, standards, and packaging |
 
 ---

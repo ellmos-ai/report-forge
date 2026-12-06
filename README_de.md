@@ -4,7 +4,7 @@
 
 Language: [English](README.md) | [Deutsch](README_de.md) | [Español](README_es.md)
 
-![CI](https://github.com/ellmos-ai/report-forge/actions/workflows/tests.yml/badge.svg)
+![CI](https://github.com/open201miles/report-forge/actions/workflows/tests.yml/badge.svg)
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)
 ![Pytest](https://img.shields.io/badge/pytest-43%20passed-brightgreen.svg)
@@ -261,11 +261,11 @@ Die Architektur von `report-forge` garantiert die folgenden 8 Laufzeit-Invariant
 
 | Repository | Rolle & Schwerpunkt | Integrationspunkt |
 |---|---|---|
-| [`anonymizer`](https://github.com/ellmos-ai/anonymizer) | PII-Maskierung & Kryptographie-Engine | Datenschutzschicht für `mode="anonymized"` |
+| [`anonymizer`](https://github.com/open201miles/anonymizer) | PII-Maskierung & Kryptographie-Engine | Datenschutzschicht für `mode="anonymized"` |
 | [`foerderplaner`](https://github.com/ellmos-ai/foerderplaner) | Diagnostik- und Förderberichts-Overlay | Domänen-Overlay mit ICF-Schemas und Berichts-Layouts |
-| [`worksheet-generator`](https://github.com/ellmos-ai/worksheet-generator) | Arbeitsblatt- und Aufgabengenerator | Erzeugt begleitende Übungs- und Lehrmaterialien |
-| [`coma`](https://github.com/ellmos-ai/coma) | Headless Multi-Agenten-Harness | Orchestriert autonome Hintergrundläufe für Berichte |
-| [`usmc`](https://github.com/ellmos-ai/usmc) | Universelle Zustandsmaschinen-Steuerung | Steuert Batch-Übergänge und Lebenszyklus-Sicherheit |
+| [`worksheet-generator`](https://github.com/open201miles/worksheet-generator) | Arbeitsblatt- und Aufgabengenerator | Erzeugt begleitende Übungs- und Lehrmaterialien |
+| [`coma`](https://github.com/open201miles/coma) | Headless Multi-Agenten-Harness | Orchestriert autonome Hintergrundläufe für Berichte |
+| [`usmc`](https://github.com/open201miles/usmc) | Universelle Zustandsmaschinen-Steuerung | Steuert Batch-Übergänge und Lebenszyklus-Sicherheit |
 | [`open-bricks`](https://github.com/open-bricks) | Dachorganisation für Developer Tools | Governance, Qualitätsstandards und Paketierung |
 
 ---

@@ -51,12 +51,12 @@ test = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/ellmos-ai/report-forge"
-Repository = "https://github.com/ellmos-ai/report-forge"
-Documentation = "https://github.com/ellmos-ai/report-forge#readme"
-Issues = "https://github.com/ellmos-ai/report-forge/issues"
-Changelog = "https://github.com/ellmos-ai/report-forge/blob/main/CHANGELOG.md"
-Security = "https://github.com/ellmos-ai/report-forge/blob/main/SECURITY.md"
+Homepage = "https://github.com/open201miles/report-forge"
+Repository = "https://github.com/open201miles/report-forge"
+Documentation = "https://github.com/open201miles/report-forge#readme"
+Issues = "https://github.com/open201miles/report-forge/issues"
+Changelog = "https://github.com/open201miles/report-forge/blob/main/CHANGELOG.md"
+Security = "https://github.com/open201miles/report-forge/blob/main/SECURITY.md"
 "Parent Organization" = "https://github.com/ellmos-ai"
 "Umbrella Ecosystem" = "https://github.com/open-bricks"
 

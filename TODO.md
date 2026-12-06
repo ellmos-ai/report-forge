@@ -12,7 +12,7 @@
   (generische Referenz-Implementierung + render_generic()).
 - [x] 8 Kern-Smoke-Tests grün (tests/test_smoke.py).
 - [x] Namens-Kurzcheck "report-forge" auf GitHub/npm/PyPI: vom Operator
-  geprüft (frei) und Repo `ellmos-ai/report-forge` angelegt.
+  geprüft (frei) und Repo `open201miles/report-forge` angelegt.
 - [x] Release-Gates-Stichprobe + PUBLIC-Schaltung: vom Operator erledigt,
   Registry/Katalog (41 Module) nachgezogen.
 - [ ] Optional: document_pipeline.py (Prioritäts-/Kategorisierungs-
@@ -43,7 +43,7 @@
 
 Kanonischer Clone: lokaler Projektklon, Branch `main`,
 HEAD `355acb5ff1abe41b384a0d1e3a00925e6ac86215`, sauber und synchron zu
-`origin/main` (`https://github.com/ellmos-ai/report-forge.git`); keine
+`origin/main` (`https://github.com/open201miles/report-forge.git`); keine
 aktive Sperrdatei gefunden. Es gibt keine
 projektbezogenen TASKPLAN-Aufgaben vor diesem Recheck.
 
