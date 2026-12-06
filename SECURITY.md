@@ -34,8 +34,8 @@
 
 If you discover a security vulnerability or privacy leak in `report-forge`, please report it privately:
 
-1. If the [Security Advisories page](https://github.com/ellmos-ai/report-forge/security/advisories) offers private vulnerability reporting, submit the report through that private form.
-2. If the private form is unavailable, open a [public contact request](https://github.com/ellmos-ai/report-forge/issues/new?title=Security%20contact%20request). Ask only for a confidential reporting channel. Keep vulnerability details, logs, documents and personal data out of the issue. Wait for a private contact before sending the report itself.
+1. If the [Security Advisories page](https://github.com/open201miles/report-forge/security/advisories) offers private vulnerability reporting, submit the report through that private form.
+2. If the private form is unavailable, open a [public contact request](https://github.com/open201miles/report-forge/issues/new?title=Security%20contact%20request). Ask only for a confidential reporting channel. Keep vulnerability details, logs, documents and personal data out of the issue. Wait for a private contact before sending the report itself.
 
 **Service Level Agreement (SLA):**
 - **Acknowledgment:** Within 48 hours.
@@ -71,8 +71,8 @@ Please do not disclose potential vulnerabilities publicly in issues or pull requ
 
 Wenn Sie eine Sicherheitslücke oder einen Datenschutzmangel in `report-forge` entdecken, melden Sie dies bitte vertraulich:
 
-1. Falls die [Advisories-Seite](https://github.com/ellmos-ai/report-forge/security/advisories) ein Formular für private Schwachstellenmeldungen anbietet, reichen Sie die Meldung dort ein.
-2. Wenn das private Formular fehlt, öffnen Sie eine [öffentliche Kontaktanfrage](https://github.com/ellmos-ai/report-forge/issues/new?title=Security%20contact%20request). Bitten Sie darin ausschließlich um einen vertraulichen Meldeweg. Halten Sie Details zur Schwachstelle, Protokolle, Dokumente und personenbezogene Daten aus dem Issue heraus. Warten Sie auf einen privaten Kontakt, bevor Sie die eigentliche Meldung übermitteln.
+1. Falls die [Advisories-Seite](https://github.com/open201miles/report-forge/security/advisories) ein Formular für private Schwachstellenmeldungen anbietet, reichen Sie die Meldung dort ein.
+2. Wenn das private Formular fehlt, öffnen Sie eine [öffentliche Kontaktanfrage](https://github.com/open201miles/report-forge/issues/new?title=Security%20contact%20request). Bitten Sie darin ausschließlich um einen vertraulichen Meldeweg. Halten Sie Details zur Schwachstelle, Protokolle, Dokumente und personenbezogene Daten aus dem Issue heraus. Warten Sie auf einen privaten Kontakt, bevor Sie die eigentliche Meldung übermitteln.
 
 **Verbindliche Reaktionsfristen (SLA):**
 - **Eingangsbestätigung:** Innerhalb von 48 Stunden.

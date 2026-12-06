@@ -88,12 +88,12 @@ def test_pyproject_pep621_metadata():
 
     # URLs
     urls = project.get("urls", {})
-    assert urls.get("Homepage") == "https://github.com/ellmos-ai/report-forge"
-    assert urls.get("Repository") == "https://github.com/ellmos-ai/report-forge"
-    assert urls.get("Documentation") == "https://github.com/ellmos-ai/report-forge#readme"
-    assert urls.get("Issues") == "https://github.com/ellmos-ai/report-forge/issues"
-    assert urls.get("Changelog") == "https://github.com/ellmos-ai/report-forge/blob/main/CHANGELOG.md"
-    assert urls.get("Security") == "https://github.com/ellmos-ai/report-forge/blob/main/SECURITY.md"
+    assert urls.get("Homepage") == "https://github.com/open201miles/report-forge"
+    assert urls.get("Repository") == "https://github.com/open201miles/report-forge"
+    assert urls.get("Documentation") == "https://github.com/open201miles/report-forge#readme"
+    assert urls.get("Issues") == "https://github.com/open201miles/report-forge/issues"
+    assert urls.get("Changelog") == "https://github.com/open201miles/report-forge/blob/main/CHANGELOG.md"
+    assert urls.get("Security") == "https://github.com/open201miles/report-forge/blob/main/SECURITY.md"
     assert "Marketing Log" not in urls
     assert urls.get("Parent Organization") == "https://github.com/ellmos-ai"
     assert urls.get("Umbrella Ecosystem") == "https://github.com/open-bricks"
@@ -147,7 +147,7 @@ def test_security_policy_present_and_sla():
     content = _read_text("SECURITY.md")
     assert "48 hours" in content or "48 Stunden" in content
     assert "5 business days" in content or "5 Werktagen" in content
-    fallback = "https://github.com/ellmos-ai/report-forge/issues/new?title=Security%20contact%20request"
+    fallback = "https://github.com/open201miles/report-forge/issues/new?title=Security%20contact%20request"
     english, german = content.split("## Deutsche Sicherheitsrichtlinie", maxsplit=1)
     assert fallback in english
     assert fallback in german

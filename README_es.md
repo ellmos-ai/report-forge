@@ -6,7 +6,7 @@
 
 Idioma: [English](README.md) | [Deutsch](README_de.md) | [Español](README_es.md)
 
-![Integración continua (CI)](https://github.com/ellmos-ai/report-forge/actions/workflows/tests.yml/badge.svg)
+![Integración continua (CI)](https://github.com/open201miles/report-forge/actions/workflows/tests.yml/badge.svg)
 ![Licencia](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)
 ![Pytest](https://img.shields.io/badge/pytest-43%20passed-brightgreen.svg)
@@ -273,11 +273,11 @@ La arquitectura de `report-forge` garantiza las siguientes 8 invariantes en tiem
 
 | Repositorio | Función y enfoque | Punto de integración |
 |---|---|---|
-| [`anonymizer`](https://github.com/ellmos-ai/anonymizer) | Enmascaramiento de PII y motor criptográfico | Capa de protección de privacidad para `mode="anonymized"` |
+| [`anonymizer`](https://github.com/open201miles/anonymizer) | Enmascaramiento de PII y motor criptográfico | Capa de protección de privacidad para `mode="anonymized"` |
 | [`foerderplaner`](https://github.com/ellmos-ai/foerderplaner) | Capa de dominio educativo y de evaluación | Capa de dominio con esquemas ICF y plantillas de informes escolares |
-| [`worksheet-generator`](https://github.com/ellmos-ai/worksheet-generator) | Compilador de hojas de ejercicios | Genera hojas de ejercicios complementarias y materiales didácticos |
-| [`coma`](https://github.com/ellmos-ai/coma) | Harness de múltiples agentes sin interfaz | Orquesta canalizaciones autónomas de procesamiento de informes en segundo plano |
-| [`usmc`](https://github.com/ellmos-ai/usmc) | Controlador universal de máquinas de estado | Gobierna las transiciones de canalizaciones por lotes y la seguridad del ciclo de vida |
+| [`worksheet-generator`](https://github.com/open201miles/worksheet-generator) | Compilador de hojas de ejercicios | Genera hojas de ejercicios complementarias y materiales didácticos |
+| [`coma`](https://github.com/open201miles/coma) | Harness de múltiples agentes sin interfaz | Orquesta canalizaciones autónomas de procesamiento de informes en segundo plano |
+| [`usmc`](https://github.com/open201miles/usmc) | Controlador universal de máquinas de estado | Gobierna las transiciones de canalizaciones por lotes y la seguridad del ciclo de vida |
 | [`open-bricks`](https://github.com/open-bricks) | Ecosistema paraguas de herramientas de desarrollo | Gobernanza entre proyectos, estándares y empaquetado |
 
 ---
